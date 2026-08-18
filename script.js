@@ -88,15 +88,83 @@ filterButtons.forEach((button) => {
 // Keep the landing page concise: show the curated selection on first load.
 document.querySelector('[data-filter="selected"]')?.click();
 
-// Desktop uses hover; touch and keyboard users can toggle the kitchen clay view.
-const kitchenCard = document.querySelector('.kitchen-card');
-if (kitchenCard) {
-  const toggleKitchen = () => {
-    const clayVisible = kitchenCard.classList.toggle('is-clay');
-    kitchenCard.setAttribute('aria-pressed', String(clayVisible));
-  };
-  kitchenCard.addEventListener('click', toggleKitchen);
-  kitchenCard.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleKitchen(); }
+// Universal experiment viewer: detailed templates for selected works, lightbox for the rest.
+const experimentDialog = document.querySelector('#experiment-dialog');
+const experimentDialogContent = experimentDialog?.querySelector('[data-dialog-content]');
+const experimentDialogClose = experimentDialog?.querySelector('[data-dialog-close]');
+const experimentTriggers = document.querySelectorAll('[data-experiment-card]');
+let lastExperimentTrigger = null;
+
+const buildGenericExperiment = (card) => {
+  const detail = document.createElement('article');
+  detail.className = 'experiment-detail experiment-detail--generic';
+
+  const header = document.createElement('header');
+  header.className = 'experiment-detail-header';
+  const title = document.createElement('h3');
+  title.textContent = card.dataset.title || 'experiment';
+  const meta = document.createElement('p');
+  meta.textContent = card.dataset.meta || '';
+  header.append(title, meta);
+
+  const media = document.createElement('figure');
+  media.className = 'experiment-dialog-media';
+  const sourceImage = card.querySelector('img');
+  if (sourceImage) {
+    const image = sourceImage.cloneNode();
+    image.removeAttribute('loading');
+    media.append(image);
+  }
+  detail.append(header, media);
+  return detail;
+};
+
+const openExperiment = (card, updateHash = true) => {
+  if (!experimentDialog || !experimentDialogContent || experimentDialog.open) return;
+  lastExperimentTrigger = card;
+  const templateId = card.dataset.template;
+  const template = templateId ? document.querySelector(`#${templateId}`) : null;
+  experimentDialogContent.replaceChildren(
+    template instanceof HTMLTemplateElement
+      ? template.content.cloneNode(true)
+      : buildGenericExperiment(card)
+  );
+  document.body.classList.add('dialog-open');
+  experimentDialog.showModal();
+  if (updateHash && card.dataset.experiment) {
+    history.replaceState(null, '', `#${card.dataset.experiment}`);
+  }
+};
+
+experimentTriggers.forEach((card) => {
+  card.addEventListener('click', () => openExperiment(card));
+  card.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openExperiment(card);
+    }
   });
-}
+});
+
+experimentDialogClose?.addEventListener('click', () => experimentDialog.close());
+experimentDialog?.addEventListener('click', (event) => {
+  if (event.target === experimentDialog) experimentDialog.close();
+});
+experimentDialog?.addEventListener('close', () => {
+  document.body.classList.remove('dialog-open');
+  experimentDialogContent?.replaceChildren();
+  if (location.hash.slice(1) === lastExperimentTrigger?.dataset.experiment) {
+    history.replaceState(null, '', '#experiments');
+  }
+  lastExperimentTrigger?.focus();
+});
+
+const openExperimentFromHash = () => {
+  const slug = location.hash.slice(1);
+  if (!slug || slug === 'experiments') return;
+  const card = document.querySelector(`[data-experiment="${CSS.escape(slug)}"]`);
+  if (card) openExperiment(card, false);
+};
+
+openExperimentFromHash();
+window.addEventListener('hashchange', openExperimentFromHash);
