@@ -1,0 +1,5 @@
+# Local review renders and temporary files
+tmp/
+
+# Large editable source image; optimized WebP versions remain tracked
+assets/profile-photo/*-original.*
