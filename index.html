@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio of Nikita Poperechnyy, digital designer working with visual systems, virtual spaces and digital culture.">
   <title>Nikita Poperechnyy — Digital Designer</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20260818">
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -13,6 +13,7 @@
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Back to top">nikita.poperechnyy</a>
     <nav class="site-nav" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experiments">Experiments</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="lang-switch" aria-label="Language"><a href="ru/index.html">ru</a><span aria-hidden="true">/</span><span aria-current="page">eng</span></div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"><a href="#projects">Projects</a><a href="#experiments">Experiments</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </header>
@@ -20,87 +21,122 @@
   <main id="main">
     <!-- HERO: edit the positioning and biography below. -->
     <section class="hero" id="top">
+      <picture class="hero-portrait" aria-hidden="true">
+        <img src="assets/profile-photo/nikita-hero-mobile.webp" alt="" fetchpriority="high">
+      </picture>
       <h1 class="hero-title reveal">Nikita<br>Poperechnyy<span class="accent-dot">.</span></h1>
       <div class="hero-bottom reveal">
         <p class="hero-role">digital designer</p>
-        <div class="hero-copy"><p>I work across visual identities, digital communication and virtual spaces. My practice combines systematic design with experiments in generative graphics and AI. I am interested in how interfaces, procedural systems and synthetic images shape perception and behaviour in digital culture.</p></div>
+        <div class="hero-copy"><p>digital designer with a background in digital media technology. I work across communication design, visual systems, 3D and interactive media.</p></div>
       </div>
     </section>
 
     <!-- PROJECTS: five confirmed projects, ordered by relevance and scope. -->
     <section class="section projects-section" id="projects">
-      <div class="section-heading reveal"><h2>Projects</h2><p>Games, identities and communication systems across academic, personal and professional practice.</p></div>
+      <div class="section-heading reveal"><h2>projects</h2><p>selected academic, personal and professional projects — from identity and communication design to games and 3D.</p></div>
       <div class="project-grid">
-        <a class="project-card reveal" href="projects/pastoral.html">
-          <figure class="project-media"><img src="assets/cases/pastoral/grid-generation.webp" alt="Procedurally generated grid environment in Pastoral" loading="lazy"><span class="project-index">01</span><span class="view-project">View project ↗</span></figure>
-<div class="project-meta"><div><h3>pastoral (prototype)</h3><p>A narrative first-person game in which player actions reshape the structure and parameters of procedurally generated spaces.</p></div><p class="project-type">graduation project · 2026</p></div>
-        </a>
         <a class="project-card reveal" href="projects/posart.html">
-          <figure class="project-media"><img src="assets/cases/posart/01-posart-cover.webp" alt="POSART visual identity and landing page" loading="lazy"><span class="project-index">02</span><span class="view-project">View project ↗</span></figure>
-<div class="project-meta"><div><h3>posart</h3><p>A visual identity and digital communication concept for an imagined art space and cultural media platform.</p></div><p class="project-type">personal identity concept</p></div>
+          <figure class="project-media"><img src="assets/cases/posart/01-posart-cover.webp" alt="POSART visual identity and landing page" loading="lazy"><span class="project-index">01</span><span class="view-project">view project ↗</span></figure>
+          <div class="project-meta"><div><h3>posart</h3><p>an identity and digital communication concept for an art space and media platform about contemporary culture.</p></div><p class="project-type">concept · 2026</p></div>
         </a>
         <a class="project-card reveal" href="projects/university-design.html">
-          <figure class="project-media"><img src="assets/cases/university-design/01-ftu-cover.webp" alt="Selected university communication materials" loading="lazy"><span class="project-index">03</span><span class="view-project">View project ↗</span></figure>
-<div class="project-meta"><div><h3>university design work</h3><p>Ongoing visual support across digital communication, social media, events, merchandise and official materials.</p></div><p class="project-type">communication design</p></div>
+          <figure class="project-media"><img src="assets/cases/university-design/01-ftu-cover.webp" alt="Selected university communication materials" loading="lazy"><span class="project-index">02</span><span class="view-project">view project ↗</span></figure>
+          <div class="project-meta"><div><h3>university design work</h3><p>communication design for a university: digital and print materials, social media, events and merchandise.</p></div><p class="project-type">communication design</p></div>
         </a>
         <a class="project-card reveal" href="projects/gryadut-priklyucheniya.html">
-          <figure class="project-media"><img src="assets/cases/gryadut-priklyucheniya/01-gp-cover.webp" alt="YouTube channel communication design" loading="lazy"><span class="project-index">04</span><span class="view-project">View project ↗</span></figure>
-<div class="project-meta"><div><h3>youtube channel design</h3><p>Communication design for a media project, spanning social content, promotional graphics and an updated online store.</p></div><p class="project-type">media project · communication</p></div>
+          <figure class="project-media"><img src="assets/cases/gryadut-priklyucheniya/01-gp-cover.webp" alt="YouTube project communication design" loading="lazy"><span class="project-index">03</span><span class="view-project">view project ↗</span></figure>
+          <div class="project-meta"><div><h3>youtube project design</h3><p>communication design for a YouTube project: social media content, an online store and promotional graphics.</p></div><p class="project-type">communication design · 2024</p></div>
         </a>
         <a class="project-card reveal" href="projects/kolobok.html">
-          <figure class="project-media"><img src="assets/cases/kolobok/05-kolobok-interview-01.webp" alt="the adventures of kolobok animated film" loading="lazy"><span class="project-index">05</span><span class="view-project">View project ↗</span></figure>
-<div class="project-meta"><div><h3>the adventures of kolobok</h3><p>A short 3D animated film created by a two-person team, combining original environments, characters, animation and voice work.</p></div><p class="project-type">3d animation · 2025</p></div>
+          <figure class="project-media"><img src="assets/cases/kolobok/05-kolobok-interview-01.webp" alt="the adventures of kolobok animated film" loading="lazy"><span class="project-index">04</span><span class="view-project">view project ↗</span></figure>
+          <div class="project-meta"><div><h3>the adventures of kolobok</h3><p>a short 3D animated film created by a two-person team, from script and modelling to animation, voice work and editing.</p></div><p class="project-type">3d animation · 2025</p></div>
+        </a>
+        <a class="project-card reveal" href="projects/pastoral.html">
+          <figure class="project-media"><img src="assets/cases/pastoral/grid-generation.webp" alt="Procedurally generated environment in Pastoral" loading="lazy"><span class="project-index">05</span><span class="view-project">view project ↗</span></figure>
+          <div class="project-meta"><div><h3>pastoral (prototype)</h3><p>a first-person game in which player actions change the structure and properties of procedurally generated environments.</p></div><p class="project-type">graduation project · 2026</p></div>
         </a>
       </div>
     </section>
 
     <section class="section experiments-section" id="experiments">
-      <div class="section-heading section-heading--compact reveal"><h2>Experiments</h2><p>Compact studies in 3D, generative media, AI and visual communication.</p></div>
-      <div class="filter-bar reveal" role="group" aria-label="Filter experiments">
-        <button class="filter-button is-active" type="button" data-filter="selected">selected</button><button class="filter-button" type="button" data-filter="media">3d / motion</button><button class="filter-button" type="button" data-filter="graphic">graphic</button><button class="filter-button" type="button" data-filter="ai">ai</button>
+      <div class="section-heading section-heading--compact reveal"><h2>experiments</h2><p>small independent works and visual studies across 3D, motion, AI and graphic design.</p></div>
+      <!-- Each card represents one experiment or a compact series; open it for the full media set. -->
+      <div class="experiment-grid">
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="january-dump" data-template="experiment-template-january-dump" data-category="media" data-featured="true" data-title="january dump" data-meta="generative video · TouchDesigner · 2026" tabindex="0" role="button" aria-label="Open january dump"><img src="assets/experiments/january-dump-cover.webp" alt="Frame from january dump with pseudo-data markers" loading="lazy"><span class="experiment-play" aria-hidden="true"><svg viewBox="0 0 18 20" focusable="false"><path d="M5 2.5 17.5 10 5 17.5Z"/></svg></span><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card kitchen-card reveal" data-experiment-card data-experiment="flat-memory" data-template="experiment-template-flat-memory" data-category="media" data-featured="true" data-title="flat memory" data-meta="3D study · Blender · 2025" tabindex="0" role="button" aria-label="Open flat memory"><div class="kitchen-media"><img class="kitchen-render" src="assets/experiments/kitchen-main.webp" alt="Painterly kitchen render" loading="lazy"><img class="kitchen-clay" src="assets/experiments/kitchen-hover.webp" alt="Untextured 3D model of the kitchen scene" loading="lazy"><span class="material-state">render / untextured</span></div><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="coffee-cup-render" data-template="experiment-template-coffee-cups" data-category="media" data-title="coffee cup render" data-meta="3D animation · Blender" tabindex="0" role="button" aria-label="Open coffee cup render"><img src="assets/experiments/coffee-cups-cover.webp" alt="Coffee cups from a vertical 3D animation" loading="lazy"><span class="experiment-play" aria-hidden="true"><svg viewBox="0 0 18 20" focusable="false"><path d="M5 2.5 17.5 10 5 17.5Z"/></svg></span><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="forest-render" data-category="media" data-title="forest render" data-meta="3D environment study" tabindex="0" role="button" aria-label="Open forest render"><img src="assets/experiments/forest-render.webp" alt="3D forest environment render" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="brewera-visuals" data-template="experiment-template-brewera" data-category="graphic ai" data-featured="true" data-title="brewera visual materials" data-meta="graphic design and AI visuals · 2026" tabindex="0" role="button" aria-label="Open Brewera visual materials"><img src="assets/experiments/brewera-ai-poster.webp" alt="Advertising poster for Brewera" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="before-the-signal-fades" data-template="experiment-template-before-signal-fades" data-category="graphic" data-featured="true" data-title="before the signal fades" data-meta="interactive installation concept · 2025" tabindex="0" role="button" aria-label="Open before the signal fades"><img src="assets/experiments/poster-tv.webp" alt="CRT installation concept before the signal fades" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="ubel-burya-posters" data-template="experiment-template-ubel" data-category="graphic" data-featured="true" data-title="буря — poster series" data-meta="poster series for Ubel · 2025" tabindex="0" role="button" aria-label="Open the Burya poster series for Ubel"><img src="assets/experiments/poster-ubel-01.webp" alt="First poster for the song Burya by Ubel" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="vivienne-westwood-zine" data-template="experiment-template-zine" data-category="graphic" data-featured="true" data-title="vivienne westwood zine" data-meta="editorial design" tabindex="0" role="button" aria-label="Open the Vivienne Westwood zine"><img src="assets/experiments/zine-vivienne-westwood.webp" alt="Spread from a zine about Vivienne Westwood" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
+        <figure class="experiment-item experiment-card reveal" data-experiment-card data-experiment="rituals-without-memory" data-template="experiment-template-rituals" data-category="ai" data-featured="true" data-title="rituals without memory" data-meta="AI image series · 2026" tabindex="0" role="button" aria-label="Open Rituals Without Memory"><img src="assets/experiments/rituals-without-memory-01.webp" alt="Masked figures dancing in an imagined ritual" loading="lazy"><span class="experiment-view" aria-hidden="true">view</span></figure>
       </div>
-      <!-- Replace placeholders with actual media while keeping data-category values. -->
-      <div class="experiment-grid experiment-grid--filtered">
-        <figure class="experiment-item experiment-item--video reveal" data-category="media" data-featured="true"><div class="video-embed video-embed--4-3"><iframe src="https://kinescope.io/embed/dqqx1jJwidxXtEi5F7hzkY" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen loading="lazy" title="january dump 2025"></iframe></div><figcaption><span>january dump</span><span>touchdesigner · 2025</span></figcaption></figure>
-        <figure class="experiment-item kitchen-card reveal" data-category="media" data-featured="true" tabindex="0" role="button" aria-pressed="false" aria-label="Switch between final kitchen render and clay model"><div class="kitchen-media"><img class="kitchen-render" src="assets/experiments/kitchen-main.webp" alt="Stylised kitchen render" loading="lazy"><img class="kitchen-clay" src="assets/experiments/kitchen-hover.webp" alt="Untextured clay model of the kitchen scene" loading="lazy"><span class="material-state">render / clay</span></div><figcaption><span>experimental kitchen render</span><span>blender · 2024</span></figcaption></figure>
-        <figure class="experiment-item experiment-item--video reveal" data-category="media" data-featured="true"><div class="video-embed video-embed--3-4"><iframe src="https://kinescope.io/embed/aSdwUzWyesatmMiDHSVSvi" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen loading="lazy" title="coffee cup render"></iframe></div><figcaption><span>coffee cup render</span><span>3d animation</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="media"><img src="assets/experiments/forest-render.webp" alt="3D forest environment render" loading="lazy"><figcaption><span>forest render</span><span>3d</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic" data-featured="true"><img src="assets/experiments/brewera-ai-poster.webp" alt="Brewera identity study poster" loading="lazy"><figcaption><span>brewera · work in progress</span><span>identity study · 2026</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic"><img src="assets/experiments/brewera-stickers1.webp" alt="Brewera sticker study one" loading="lazy"><figcaption><span>brewera stickers #1</span><span>visual study · 2026</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic"><img src="assets/experiments/brewera-stickers2.webp" alt="Brewera sticker study two" loading="lazy"><figcaption><span>brewera stickers #2</span><span>visual study · 2026</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic"><img src="assets/experiments/brewera-stickers3.webp" alt="Brewera sticker study three" loading="lazy"><figcaption><span>brewera stickers #3</span><span>visual study · 2026</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic" data-featured="true"><img src="assets/experiments/poster-tv.webp" alt="Experimental television poster" loading="lazy"><figcaption><span>poster #1</span><span>visual · 2025</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic"><img src="assets/experiments/poster-ubel-01.webp" alt="Experimental poster composition one" loading="lazy"><figcaption><span>poster #2</span><span>visual · 2025</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic"><img src="assets/experiments/poster-ubel-02.webp" alt="Experimental poster composition two" loading="lazy"><figcaption><span>poster #3</span><span>visual · 2025</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="graphic" data-featured="true"><img src="assets/experiments/zine-vivienne-westwood.webp" alt="Vivienne Westwood zine spread" loading="lazy"><figcaption><span>zine study</span><span>editorial</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai" data-featured="true"><img src="assets/experiments/ai-1.webp" alt="AI visual study one" loading="lazy"><figcaption><span>ai visual #1</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-2.webp" alt="AI visual study two" loading="lazy"><figcaption><span>ai visual #2</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-3.webp" alt="AI visual study three" loading="lazy"><figcaption><span>ai visual #3</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-4.webp" alt="AI visual study four" loading="lazy"><figcaption><span>ai visual #4</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-5.webp" alt="AI visual study five" loading="lazy"><figcaption><span>ai visual #5</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-6.webp" alt="AI visual study six" loading="lazy"><figcaption><span>ai visual #6</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai" data-featured="true"><img src="assets/experiments/ai-7.webp" alt="AI visual study seven" loading="lazy"><figcaption><span>ai visual #7</span><span>ai</span></figcaption></figure>
-        <figure class="experiment-item reveal" data-category="ai"><img src="assets/experiments/ai-8.webp" alt="AI visual study eight" loading="lazy"><figcaption><span>ai visual #8</span><span>ai</span></figcaption></figure>
-      </div>
+
+      <!-- Edit the extended experiment texts and media inside these templates. -->
+      <template id="experiment-template-january-dump">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>january dump</h3><p>generative video · TouchDesigner · 2026</p></header><div class="video-embed video-embed--4-3"><iframe src="https://kinescope.io/embed/dqqx1jJwidxXtEi5F7hzkY" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen loading="lazy" title="january dump"></iframe></div><div class="experiment-detail-copy experiment-detail-copy--single"><p>an experimental video diary about the first weeks of the year and a sense of derealization. In TouchDesigner, current frames are mixed with previous ones, while graphic markers turn the personal recording into a form of machine surveillance.</p></div></article>
+      </template>
+      <template id="experiment-template-flat-memory">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>flat memory</h3><p>3D study · Blender · 2025</p></header><div class="experiment-horizontal-scroll" aria-label="Flat memory images"><figure class="experiment-slide experiment-slide--square"><img src="assets/experiments/kitchen-main.webp" alt="Final painterly render from flat memory"></figure><figure class="experiment-slide experiment-slide--square"><img src="assets/experiments/kitchen-hover.webp" alt="Untextured 3D model from flat memory"></figure></div><div class="experiment-detail-copy experiment-detail-copy--single"><p>a 3D scene based on a visual reference that reminded me of my grandfather’s apartment — a place I used to visit but can no longer access. Hand-painted textures visually flatten the volume and turn the 3D space into an almost hand-drawn image.</p></div></article>
+      </template>
+      <template id="experiment-template-coffee-cups">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>coffee cup render</h3><p>3D animation · Blender</p></header><div class="video-embed video-embed--3-4 experiment-detail-video--portrait"><iframe src="https://kinescope.io/embed/aSdwUzWyesatmMiDHSVSvi" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen loading="lazy" title="coffee cup render"></iframe></div></article>
+      </template>
+      <template id="experiment-template-before-signal-fades">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>before the signal fades</h3><p>interactive installation concept · 2025</p></header><figure class="experiment-dialog-media"><img src="assets/experiments/poster-tv.webp" alt="CRT screens in the installation concept before the signal fades"></figure><div class="experiment-detail-copy experiment-detail-copy--single"><p>concept for an interactive installation comprising five CRT screens. Rotary controls shift images from external silhouettes to X-ray states, connecting ideas of depth, intimacy and the impossibility of stopping time.</p></div></article>
+      </template>
+      <template id="experiment-template-brewera">
+        <article class="experiment-detail">
+          <header class="experiment-detail-header"><h3>brewera visual materials</h3><p>graphic design and AI visuals · 2026</p></header>
+          <div class="experiment-detail-copy experiment-detail-copy--single"><p>visual concepts for Brewera coffee shop: an advertising poster, two AI-generated directions and a sticker pack with mockups.</p></div>
+          <section class="experiment-scroll-section"><h4>advertising poster</h4><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/brewera-ai-poster.webp" alt="Advertising poster for Brewera"></figure></div></section>
+          <section class="experiment-scroll-section"><h4>people with coffee</h4><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-1.webp" alt="Brewera image visual with a person and coffee, version one"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-2.webp" alt="Brewera image visual with a person and coffee, version two"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-3.webp" alt="Brewera image visual with a person and coffee, version three"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-4.webp" alt="Brewera image visual with a person and coffee, version four"></figure></div></section>
+          <section class="experiment-scroll-section"><h4>early visual direction</h4><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-5.webp" alt="Early Brewera visual with a futuristic white space and plants, version one"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/ai-6.webp" alt="Early Brewera visual with a futuristic white space and plants, version two"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/ai-7.webp" alt="Early Brewera visual with a futuristic white space and plants, version three"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/ai-8.webp" alt="Early Brewera visual with a futuristic white space and plants, version four"></figure></div></section>
+          <section class="experiment-scroll-section"><h4>sticker pack and mockups</h4><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/brewera-stickers-pack.webp" alt="Complete Brewera sticker pack"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/brewera-stickers1.webp" alt="Brewera sticker mockup, version one"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/brewera-stickers2.webp" alt="Brewera sticker mockup, version two"></figure><figure class="experiment-slide experiment-slide--portrait"><img src="assets/experiments/brewera-stickers3.webp" alt="Brewera sticker mockup, version three"></figure></div></section>
+        </article>
+      </template>
+      <template id="experiment-template-ubel">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>буря — poster series</h3><p>poster series for Ubel · 2025</p></header><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--poster"><img src="assets/experiments/poster-ubel-01.webp" alt="First poster for the song Burya by Ubel"></figure><figure class="experiment-slide experiment-slide--poster"><img src="assets/experiments/poster-ubel-02.webp" alt="Second poster for the song Burya by Ubel"></figure></div><div class="experiment-detail-copy experiment-detail-copy--single"><p>two posters for the song “Буря” by Ubel. Floating figures, birds and thorns convey a growing threat, loss of stability and internal tension.</p></div></article>
+      </template>
+      <template id="experiment-template-zine">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>vivienne westwood zine</h3><p>editorial design</p></header><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/zine-vivienne-westwood.webp" alt="Opening spread from the Vivienne Westwood zine"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/zine-vivienne-westwood-2.webp" alt="Spread about Malcolm McLaren"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/zine-vivienne-westwood-3.webp" alt="Photographic spread from the Vivienne Westwood zine"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/zine-vivienne-westwood-4.webp" alt="Punk-themed spread from the Vivienne Westwood zine"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/zine-vivienne-westwood-5.webp" alt="Self-criticism spread from the Vivienne Westwood zine"></figure></div><div class="experiment-detail-copy experiment-detail-copy--single"><p>a zine about Vivienne Westwood combining archival photographs, large-scale typography, handwritten marks and collage composition.</p></div></article>
+      </template>
+      <template id="experiment-template-rituals">
+        <article class="experiment-detail"><header class="experiment-detail-header"><h3>rituals without memory</h3><p>AI image series · 2026</p></header><div class="experiment-horizontal-scroll"><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-01.webp" alt="Masked figures dancing in an imagined ritual"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-03.webp" alt="Masked figure vacuuming a cloth"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-04.webp" alt="Masked figures carrying a quilt"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-05.webp" alt="Figures holding hands around a drawn circle"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-07.webp" alt="Black and white gloved hands meeting outdoors"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-08.webp" alt="Masked figure washing hands in a bathroom"></figure><figure class="experiment-slide experiment-slide--landscape"><img src="assets/experiments/rituals-without-memory-09.webp" alt="Family seated at a table in a field"></figure></div><div class="experiment-detail-copy experiment-detail-copy--single"><p>an AI image series that emerged from a failed attempt to make a short film. A model trained on abstract images tried to depict familiar forms and situations but, instead of a coherent narrative, produced scenes resembling documentary photographs of unknown rituals.</p></div></article>
+      </template>
+      <dialog class="experiment-dialog" id="experiment-dialog" aria-label="Experiment details"><div class="experiment-dialog-shell"><button class="experiment-dialog-close" type="button" data-dialog-close aria-label="Close experiment">close ×</button><div class="experiment-dialog-content" data-dialog-content></div></div></dialog>
     </section>
 
     <section class="section skills-section" id="about">
-      <div class="section-heading reveal"><h2>Skills &amp; tools</h2><p>Bachelor’s degree in Digital Technologies in the Media Industry, 2026.</p></div>
+      <div class="section-heading reveal"><h2>skills</h2><p>bachelor’s degree in Digital Technologies in the Media Industry, 2026.<br><br>master’s degree in Art &amp; Science, 2028.</p></div>
       <!-- Public list intentionally omits proficiency labels. -->
       <div class="skill-list reveal">
-        <div class="skill-row"><h3>Design</h3><p>Figma, Photoshop, Illustrator, visual research, concept development, photography</p><span>01</span></div>
-        <div class="skill-row"><h3>Motion / Media</h3><p>After Effects, Adobe Animate, TouchDesigner, AI image generation</p><span>02</span></div>
-        <div class="skill-row"><h3>3D / Game</h3><p>Blender, Unity</p><span>03</span></div>
-        <div class="skill-row"><h3>Web / Code</h3><p>HTML, CSS, JavaScript</p><span>04</span></div>
+        <div class="skill-row"><h3>design</h3><p>Figma, Photoshop, Illustrator, InDesign</p><span>01</span></div>
+        <div class="skill-row"><h3>motion</h3><p>After Effects, Premiere Pro, Adobe Animate, TouchDesigner</p><span>02</span></div>
+        <div class="skill-row"><h3>3D</h3><p>Blender, Unity</p><span>03</span></div>
+        <div class="skill-row"><h3>code</h3><p>HTML, CSS, JavaScript, Python</p><span>04</span></div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
-      <div class="contact-intro reveal"><h2>Get in<br><em>touch.</em></h2><p>For questions about the portfolio, individual projects or additional materials, contact me by email or Telegram.</p></div>
-      <!-- CONTACTS: keep only confirmed channels. -->
-      <div class="contact-links reveal">
-        <a href="https://t.me/napytg" target="_blank" rel="noreferrer"><span>Telegram</span><span>@napytg ↗</span></a>
-        <a href="mailto:nikita.poperechnyy@yandex.ru"><span>Email</span><span>nikita.poperechnyy@yandex.ru ↗</span></a>
+      <div class="contact-intro reveal"><h2>get in<br><em>touch.</em></h2><p>i’d be happy to discuss collaboration and answer any questions!</p></div>
+      <!-- CONTACTS / SOCIALS: edit confirmed links in the two groups below. -->
+      <div class="contact-groups reveal">
+        <div class="contact-group">
+          <p class="contact-group-title">contact</p>
+          <div class="contact-links">
+            <a href="https://t.me/napytg" target="_blank" rel="noreferrer"><span>Telegram</span><span>@napytg ↗</span></a>
+            <a href="mailto:nikita.poperechnyy@yandex.ru"><span>Email</span><span>nikita.poperechnyy@yandex.ru ↗</span></a>
+          </div>
+        </div>
+        <div class="contact-group">
+          <p class="contact-group-title">socials</p>
+          <div class="contact-links">
+            <a href="https://www.instagram.com/nikita.poperechnyy/" target="_blank" rel="noreferrer"><span>Instagram</span><span>@nikita.poperechnyy ↗</span></a>
+            <a href="https://t.me/createnotlookfor" target="_blank" rel="noreferrer"><span>Telegram channel</span><span>@createnotlookfor ↗</span></a>
+          </div>
+        </div>
       </div>
       <footer><p>© <span data-year></span> Nikita Poperechnyy</p><a href="#top">Back to top ↑</a></footer>
     </section>
