@@ -207,5 +207,313 @@ html[lang="ru"] .experiment-view::before{content:"смотреть"}
 @media (max-width:560px) and (min-width:431px){.hero{display:flex;flex-direction:column;gap:0;min-height:auto;padding-top:clamp(48px,10vw,64px);padding-bottom:clamp(54px,10vw,72px);overflow:visible}.hero-portrait{order:0;flex:0 0 auto;width:min(62vw,280px);aspect-ratio:1;align-self:flex-start;margin:0 0 44px}.hero-title{order:1;max-width:none;margin:0 0 40px;font-size:clamp(38px,10vw,52px);line-height:.79}.hero-bottom{order:2;width:100%;grid-template-columns:1fr;gap:18px}}
 @media (max-width:430px){.hero{display:flex;flex-direction:column;gap:0;overflow:visible}.hero-portrait{order:0;flex:0 0 auto;width:calc(100% + (2 * var(--pad)));aspect-ratio:1;margin:0 calc(-1 * var(--pad)) 50px}.hero-title{order:1;max-width:none;margin:0 0 46px;font-size:clamp(38px,14vw,62px)}.hero-bottom{order:2;width:100%;grid-template-columns:1fr}}
 
-/* Project-section labels repeat the metadata labels used for type, year and tools. */
-.case-block h2{color:var(--muted);font-size:12px;font-weight:400;line-height:1.35;letter-spacing:normal;text-transform:lowercase}
+/* Global design system: five semantic type roles and an 8 px spacing rhythm. */
+:root{
+  --type-meta:14px;
+  --type-body:16px;
+  --type-subheading:32px;
+  --type-heading:96px;
+  --type-display:128px;
+  --space-1:8px;
+  --space-2:16px;
+  --space-3:24px;
+  --space-4:32px;
+  --space-5:40px;
+  --space-6:48px;
+  --space-7:64px;
+  --space-8:96px;
+  --space-9:128px;
+  --section-space:144px;
+  --section-heading-gap:64px;
+  --card-row-gap:96px;
+  --case-media-gap:96px;
+  --pad:48px;
+}
+
+@media (max-width:1100px){
+  :root{
+    --type-subheading:28px;
+    --type-heading:64px;
+    --type-display:80px;
+    --section-space:112px;
+    --section-heading-gap:48px;
+    --card-row-gap:64px;
+    --case-media-gap:80px;
+    --pad:32px;
+  }
+}
+
+@media (max-width:760px){
+  :root{
+    --type-subheading:24px;
+    --type-heading:48px;
+    --type-display:48px;
+    --section-space:96px;
+    --section-heading-gap:48px;
+    --card-row-gap:40px;
+    --case-media-gap:64px;
+    --pad:16px;
+  }
+}
+
+body{font-size:var(--type-body);line-height:1.4}
+
+/* 14 px: navigation, metadata, captions and utility labels. */
+.wordmark,
+.site-nav,
+.site-nav a,
+.lang-switch,
+.lang-switch a,
+.menu-toggle,
+.mobile-nav,
+.mobile-nav a,
+.hero-kicker,
+.eyebrow,
+.project-index,
+.project-meta .project-type,
+.project-facts dt,
+.case-block h2,
+.case-image figcaption,
+.case-video figcaption,
+.experiment-item figcaption,
+.experiment-detail-header p,
+.experiment-scroll-section h4,
+.contact-group-title,
+.material-state,
+.back-link,
+.next-project span,
+.image-fallback,
+footer{font-size:var(--type-meta);line-height:1.35}
+.view-project::before,
+.view-project::after,
+.experiment-view::before,
+.experiment-view::after{font-size:var(--type-meta)}
+
+/* 16 px: every regular description, list and supporting paragraph. */
+.hero-role,
+.hero-copy,
+.section-heading>p:last-child,
+.project-meta p,
+.project-facts dd,
+.case-block p,
+.case-block p+p,
+.contribution-block li,
+.skill-row p,
+.contact-intro p,
+.contact-links,
+.contact-links a,
+.experiment-detail-copy p,
+.experiment-dialog-close{font-size:var(--type-body);line-height:1.4}
+
+/* 24/28/32 px: card titles, leads and next-project titles. */
+.project-meta h3,
+.skill-row h3,
+.project-summary .lead,
+.next-project strong{font-size:var(--type-subheading);line-height:1.1;letter-spacing:-.035em}
+
+/* 48/64/96 px: section and dialog headings. */
+.section-heading h2,
+html[lang="ru"] .experiments-section .section-heading h2,
+.contact-intro h2,
+.experiment-detail-header h3{font-size:var(--type-heading);line-height:.88;letter-spacing:-.06em}
+
+/* 48/80/128 px: the personal hero and individual case titles. */
+.hero-title,
+.project-hero h1,
+html[lang="ru"] .project-hero h1{font-size:var(--type-display);line-height:.82;letter-spacing:-.07em}
+
+/* Shared page rhythm. */
+.site-header,.project-page .site-header{padding:var(--space-3) var(--pad)}
+.site-nav{gap:var(--space-4)}
+.hero{padding:var(--space-7) var(--pad) var(--space-6);gap:var(--space-6)}
+.hero-title{margin:auto 0 var(--space-7)}
+.hero-bottom{gap:var(--space-6);padding-top:var(--space-2)}
+.section{padding:var(--section-space) var(--pad)}
+.section-heading,.section-heading--compact{gap:var(--space-4);margin-bottom:var(--section-heading-gap)}
+
+/* Projects: tight internal grouping and a clearly larger gap between cards. */
+.project-grid{row-gap:var(--card-row-gap);column-gap:var(--space-6)}
+.project-meta{gap:var(--space-2);padding-top:var(--space-2)}
+.project-meta>div>p{margin-top:var(--space-1)}
+.project-meta .project-type{order:initial;margin-top:0}
+.view-project{right:var(--space-2);bottom:var(--space-2)}
+
+/* Skills and contacts use the same vertical spacing tokens. */
+.skills-section{padding-bottom:var(--section-space)}
+.skill-row{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--space-4);padding:var(--space-3) 0}
+.contact-section{padding:var(--space-6) var(--pad) var(--space-3)}
+.contact-intro{gap:var(--space-6)}
+.contact-groups{gap:var(--space-7);margin-top:var(--space-7)}
+.contact-group-title{margin-bottom:var(--space-1)}
+.contact-links a{padding:var(--space-2) 0}
+footer{margin-top:var(--space-5)}
+
+/* Project pages follow the same type and spacing hierarchy. */
+.project-hero{padding:var(--space-8) var(--pad) var(--space-4)}
+.project-hero .back-link{margin-bottom:var(--space-9)}
+.project-summary{gap:var(--space-8);margin-top:var(--space-8);padding-top:var(--space-3)}
+.project-facts{gap:var(--space-2)}
+.case-content{padding:var(--section-space) var(--pad)}
+.case-block{gap:var(--space-6);margin-bottom:var(--case-media-gap)}
+.case-block p+p{margin-top:var(--space-2)}
+.case-image,.case-video,.case-gallery{margin-bottom:var(--case-media-gap)}
+.case-gallery{gap:var(--space-2)}
+.case-image figcaption,.case-video figcaption{padding-top:var(--space-1)}
+.contribution-block li{padding:var(--space-1) 0}
+.next-project{align-items:center;gap:var(--space-4);padding:var(--space-7) var(--pad)}
+
+/* Experiment grid and pop-ups share the same spacing rhythm. */
+.experiment-grid{column-gap:var(--space-2)}
+.experiment-item,.experiment-item--tall,.experiment-item--wide,.experiment-item--portrait{margin-bottom:var(--space-2)}
+.experiment-dialog-shell{padding:var(--space-2) var(--space-6) var(--space-6)}
+.experiment-dialog-close{margin-bottom:var(--space-3)}
+.experiment-detail-header{gap:var(--space-3);margin-bottom:var(--space-3);padding-top:var(--space-1)}
+.experiment-detail-copy{gap:var(--space-4);margin-top:0}
+.experiment-detail-copy + .video-embed,
+.experiment-detail-copy + .experiment-horizontal-scroll,
+.experiment-detail-copy + .experiment-dialog-media{margin-top:var(--space-6)}
+.experiment-scroll-section{margin-top:var(--space-7)}
+.experiment-scroll-section h4{margin-bottom:var(--space-1);padding-top:var(--space-1)}
+.experiment-horizontal-scroll{gap:var(--space-2);padding-bottom:var(--space-2)}
+
+/* Text glyphs avoid emoji substitution on iOS. */
+.contact-links a>span:last-child::after{
+  content:" \2197\FE0E";
+  font-family:Helvetica,Arial,sans-serif;
+  font-size:var(--type-meta);
+}
+
+@media (min-width:761px) and (max-width:1100px){
+  .site-header,.project-page .site-header{padding:var(--space-2) var(--pad)}
+  .hero{padding-top:var(--space-6);padding-bottom:var(--space-6);gap:var(--space-4)}
+  .hero-title{margin-bottom:var(--space-6)}
+  .hero-bottom{gap:var(--space-2)}
+  .project-grid{column-gap:var(--space-4)}
+  .project-summary{gap:var(--space-7);margin-top:var(--space-7)}
+  .project-hero .back-link{margin-bottom:var(--space-8)}
+  .case-block{gap:var(--space-4)}
+}
+
+@media (max-width:760px){
+  .site-header,.project-page .site-header{padding:var(--space-2) var(--pad)}
+  .mobile-nav{padding:var(--space-3) var(--pad);gap:var(--space-2)}
+  .hero{padding-bottom:var(--space-7);gap:0}
+  .hero-title{margin-bottom:var(--space-5)}
+  .hero-bottom{gap:var(--space-2);padding-top:var(--space-2)}
+  .section-heading{gap:var(--space-3)}
+  .project-grid{gap:var(--card-row-gap)}
+  .project-meta{grid-template-columns:1fr;gap:var(--space-1);padding-top:12px}
+  .project-meta .project-type{order:initial;text-align:left}
+  .project-meta>div>p{display:none}
+  .view-project{right:var(--space-1);bottom:var(--space-1);padding:6px var(--space-1)}
+  .skill-row{grid-template-columns:1fr;gap:var(--space-1);padding:var(--space-2) 0}
+  .skill-row p{grid-column:1;grid-row:2}
+  .contact-intro{gap:var(--space-3)}
+  .contact-groups{grid-template-columns:1fr;gap:var(--space-5);margin-top:var(--space-6)}
+  .project-hero{padding-top:var(--space-7)}
+  .project-hero .back-link{margin-bottom:var(--space-7)}
+  .project-summary{grid-template-columns:1fr;gap:var(--space-5);margin-top:var(--space-7);padding-top:var(--space-2)}
+  .case-block{grid-template-columns:1fr;gap:var(--space-2)}
+  .next-project{align-items:center;padding:var(--space-6) var(--pad)}
+  .experiment-grid{column-gap:var(--space-1)}
+  .experiment-item,.experiment-item--tall,.experiment-item--wide,.experiment-item--portrait{margin-bottom:var(--space-1)}
+  .experiment-dialog-shell{padding:var(--space-2) var(--pad) var(--space-6)}
+  .experiment-detail-header{gap:var(--space-1)}
+  .experiment-detail-copy{gap:var(--space-2)}
+  .experiment-horizontal-scroll{gap:var(--space-1);padding-bottom:var(--space-1)}
+}
+
+@media (max-width:560px) and (min-width:431px){
+  .hero{padding-top:var(--space-6)}
+  .hero-portrait{margin-bottom:var(--space-6)}
+}
+
+@media (max-width:430px){
+  .hero{padding-top:0}
+  .hero-portrait{margin-bottom:var(--space-6)}
+}
+
+/* Stable mobile header controls: changing menu/close labels must not move the language button. */
+@media (max-width:760px){
+  .menu-toggle{
+    inline-size:72px;
+    min-inline-size:72px;
+    padding-inline:0;
+    text-align:center;
+  }
+}
+
+/* Case-section labels use the same quiet metadata treatment everywhere. */
+.case-block h2{
+  color:var(--muted);
+  font-weight:400;
+  letter-spacing:0;
+}
+
+/* Pop-up rhythm stays intact after JS wraps horizontal galleries in a scroll frame. */
+.experiment-detail-header{margin-bottom:0}
+.experiment-detail-header + .experiment-detail-copy{margin-top:var(--space-3)}
+.experiment-detail-copy + .video-embed,
+.experiment-detail-copy + .experiment-dialog-media,
+.experiment-detail-copy + .experiment-horizontal-scroll,
+.experiment-detail-copy + .experiment-scroll-frame{margin-top:var(--space-6)}
+.experiment-detail-header + .video-embed,
+.experiment-detail-header + .experiment-dialog-media,
+.experiment-detail-header + .experiment-horizontal-scroll,
+.experiment-detail-header + .experiment-scroll-frame{margin-top:var(--space-6)}
+.experiment-scroll-frame > .experiment-horizontal-scroll{margin-top:0}
+
+/* Main-page role follows the quiet metadata style used across the portfolio. */
+.hero-role{
+  color:var(--muted);
+  font-size:var(--type-meta);
+  line-height:1.35;
+}
+
+/* Project covers stay visually clean; titles provide enough separation below them. */
+.project-index{display:none}
+.project-meta{
+  grid-template-columns:minmax(0,1fr);
+  gap:var(--space-1);
+  border-top:0;
+}
+.project-meta .project-type{
+  order:-1;
+  margin:0;
+  text-align:left;
+}
+
+/* Smooth internal navigation and a scrollbar that belongs to the site palette. */
+html{
+  scroll-padding-top:var(--space-7);
+  scrollbar-width:thin;
+  scrollbar-color:var(--accent) var(--bg);
+}
+html::-webkit-scrollbar{width:10px}
+html::-webkit-scrollbar-track{background:var(--bg)}
+html::-webkit-scrollbar-thumb{
+  min-height:48px;
+  border:2px solid var(--bg);
+  border-radius:999px;
+  background:var(--accent);
+}
+html::-webkit-scrollbar-thumb:hover{background:#6d86ff}
+.experiment-dialog-shell{
+  scrollbar-color:var(--accent) transparent;
+}
+.experiment-dialog-shell::-webkit-scrollbar-thumb{
+  border:1px solid transparent;
+  background:var(--accent);
+}
+.experiment-dialog-shell::-webkit-scrollbar-thumb:hover{background:#6d86ff}
+
+.experiment-scroll-section h4{
+  color:var(--muted);
+  font-size:var(--type-meta);
+  font-weight:400;
+  letter-spacing:0;
+}
+
+@media (max-width:760px){
+  .experiment-detail-header{gap:var(--space-2)}
+}

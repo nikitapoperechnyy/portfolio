@@ -118,7 +118,7 @@ const initializeHorizontalScrollers = (root) => {
         const fallback = direction > 0 ? scroller.scrollWidth : 0;
         scroller.scrollTo({
           left: target ? slidePosition(target) : fallback,
-          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+          behavior: 'auto'
         });
       };
 
